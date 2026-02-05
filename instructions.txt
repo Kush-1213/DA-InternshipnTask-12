@@ -1,0 +1,17 @@
+
+HOW TO GENERATE REMAINING FILES (5–10 MINUTES)
+
+1. Open Power BI Desktop
+2. Get Data → CSV → Select Sample - Superstore.csv
+3. Open Power Query Editor
+4. Apply transformations mentioned in transformation_notes.txt
+5. Close & Apply
+6. Save file as: task12_transform.pbix
+
+Create visuals:
+- Bar chart: Sales by Category
+- Line chart: Sales by Month
+- Pie chart: Sales by Segment
+
+Export:
+File → Export → PDF → Save as dashboard_export.pdf

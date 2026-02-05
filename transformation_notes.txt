@@ -1,0 +1,50 @@
+
+Task 12: Power BI – Data Transformation using Power Query
+Dataset Used: Sample - Superstore.csv
+
+Steps Performed (As per Hints):
+
+1. Imported dataset into Power BI using CSV connector.
+2. Opened Power Query Editor for data cleaning and transformation.
+3. Removed unwanted columns such as Postal Code (not useful for analysis).
+4. Renamed column headers to be more readable (e.g., Order ID, Order Date).
+5. Fixed missing values:
+   - Checked for nulls in Sales, Profit, Quantity.
+   - Removed rows with critical missing values.
+6. Changed data types correctly:
+   - Dates → Date
+   - Sales, Profit → Decimal Number
+   - Quantity → Whole Number
+7. Split columns:
+   - Split Order Date into Year and Month for analysis.
+8. Created conditional columns:
+   - Sales Category:
+        Low    : Sales < 100
+        Medium : 100–500
+        High   : > 500
+9. Applied changes and loaded the model.
+
+Visuals Created (2–3):
+1. Bar Chart – Sales by Category
+2. Line Chart – Sales Trend by Month
+3. Pie Chart – Sales by Segment
+
+Interview Questions – Short Answers:
+
+• Why Power Query is used?
+  Power Query is used for data cleaning, transformation, and shaping before analysis.
+
+• Merge vs Append?
+  Merge joins tables column-wise, Append combines tables row-wise.
+
+• Why datatype matters?
+  Correct datatypes ensure accurate calculations and visuals.
+
+• Measures vs Columns?
+  Measures are calculated dynamically, columns are stored values.
+
+• Common data cleaning steps?
+  Removing duplicates, fixing nulls, changing datatypes, renaming columns.
+
+Final Outcome:
+Gained hands-on experience in real-world data transformation using Power Query.
